@@ -9,7 +9,7 @@
 <link rel="canonical" href="https://neotoma.io/es/install/system-changes/">
 <link rel="alternate" hreflang="en" href="https://neotoma.io/install/system-changes/">
 <link rel="alternate" hreflang="es" href="https://neotoma.io/es/install/system-changes/">
-<link rel="alternate" type="text/markdown" href="/pr-2981/source/es/install/system-changes.md" title="Markdown source at f0486a5">
+<link rel="alternate" type="text/markdown" href="/pr-2981/source/es/install/system-changes.md" title="Markdown source at 87d921e">
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="Neotoma">
 <meta property="og:title" content="Qué cambia en tu sistema | Neotoma">
@@ -30,7 +30,7 @@
 <meta name="twitter:image:alt" content="Neotoma, sistema de registro para agentes de IA. Un archivo de registros conservados se conecta con una persona, una tarea, una conversación, un agente y un registro de fecha.">
 <meta name="docs-viewer-source" content="docs/topics/es/install/system-changes.md">
 <meta name="docs-viewer-original-source" content="docs/topics/install/system-changes.md">
-<meta name="docs-viewer-commit" content="f0486a5f10939db665ba2eacb343623f11884751">
+<meta name="docs-viewer-commit" content="87d921edc0479b7bb5b2b8defeab84d101ec20f8">
 <meta name="docs-viewer-applies-to" content="Se aplica a la versión publicada v0.27.0. Las afirmaciones se comprobaron en v0.26.0 (b6ae615) el 27 de octubre de 2026; la instalación y la configuración no cambiaron en v0.27.0. Comprueba la versión y la vía de entorno que vas a usar. Un cliente remoto que se conecta a una instancia ya operada no necesita que la CLI de Neotoma esté instalada en la máquina cliente.">
 <link rel="icon" href="/pr-2981/favicon.svg" type="image/svg+xml">
 <link rel="icon" href="/pr-2981/favicon.ico" sizes="any">
@@ -3298,7 +3298,7 @@ a:focus-visible,pre:focus-visible,.dv-table:focus-visible,summary:focus-visible{
 
 <h1>Qué cambia en tu sistema</h1>
 <p class="dv-summary">La instalación, la inicialización y la conexión de un entorno pueden afectar a máquinas y archivos de configuración distintos.</p>
-<p class="dv-meta">Fuente de esta traducción: <code>docs/topics/es/install/system-changes.md</code> · <a href="/pr-2981/source/es/install/system-changes.md">Leer Markdown</a> · Original en inglés: <code>docs/topics/install/system-changes.md</code> · <a href="/pr-2981/source/install/system-changes.md">Leer original</a> · <code>f0486a5</code></p>
+<p class="dv-meta">Fuente de esta traducción: <code>docs/topics/es/install/system-changes.md</code> · <a href="/pr-2981/source/es/install/system-changes.md">Leer Markdown</a> · Original en inglés: <code>docs/topics/install/system-changes.md</code> · <a href="/pr-2981/source/install/system-changes.md">Leer original</a> · <code>87d921e</code></p>
 
 </header>
 <div class="dv-body">
@@ -3306,7 +3306,7 @@ a:focus-visible,pre:focus-visible,.dv-table:focus-visible,summary:focus-visible{
 <p>Instalar el paquete npm añade un binario CLI global en la máquina donde se ejecuta el comando. <code>neotoma init</code> crea configuración local y perfiles de bases de datos de desarrollo y producción. Después, la configuración del entorno, un plugin nativo o un adaptador SDK puede cambiar la configuración de ese entorno o capturar eventos posteriores. Son decisiones separadas: conectar un cliente remoto autenticado no inicializa por sí solo un registro local de Neotoma.</p>
 <p>Antes de ejecutar un comando, elige la <a href="/pr-2981/es/install/">guía de conexión</a> de tu entorno. Distingue stdio local, MCP remoto autenticado, plugin nativo, configuración manual, adaptador SDK y registro. Revisa el comando y sus permisos antes de ejecutarlo; un comando de configuración completado no demuestra que el entorno pueda leer la instancia prevista ni que funcione la captura opcional.</p>
 <h2 id="files-and-permissions-for-a-local-installation">Archivos y permisos de una instalación local</h2>
-<p><code>npm install -g neotoma@0.27.0</code> añade el binario CLI. <code>neotoma init</code> crea un directorio de configuración, dos bases de datos SQLite locales (perfiles de desarrollo y producción) y un archivo de entorno. Por defecto, init añade también una entrada de Neotoma a la configuración MCP de Cursor. Ejecuta <code>neotoma init --interactive</code> para elegir cada paso.</p>
+<p><code>npm install -g neotoma@0.33.0</code> añade el binario CLI. <code>neotoma init</code> crea un directorio de configuración, dos bases de datos SQLite locales (perfiles de desarrollo y producción) y un archivo de entorno. Por defecto, init añade también una entrada de Neotoma a la configuración MCP de Cursor. Ejecuta <code>neotoma init --interactive</code> para elegir cada paso.</p>
 <p>El inventario siguiente describe rutas locales y efectos del flujo documentado de instalación y configuración de Claude Code. Otros entornos tienen sus propias guías y pueden afectar a otros archivos. Estas rutas y el comportamiento de reset no prometen que un cliente remoto escriba en su propia máquina.</p>
 <div class="dv-table" tabindex="0" role="region" aria-label="Archivos y permisos de una instalación local"><table>
 <thead>
