@@ -9,7 +9,7 @@
 <link rel="canonical" href="https://neotoma.io/observations/">
 <link rel="alternate" hreflang="en" href="https://neotoma.io/observations/">
 <link rel="alternate" hreflang="es" href="https://neotoma.io/es/observations/">
-<link rel="alternate" type="text/markdown" href="/pr-2987/source/observations.md" title="Markdown source at 9f60769">
+<link rel="alternate" type="text/markdown" href="/pr-2987/source/observations.md" title="Markdown source at e34f1ff">
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="Neotoma">
 <meta property="og:title" content="Observations | Neotoma">
@@ -30,7 +30,7 @@
 <meta name="twitter:image:alt" content="Neotoma, the system of record for AI agents. A paper archive of retained records connects with a person, task, conversation, agent and date record.">
 <meta name="docs-viewer-source" content="docs/topics/architecture/observations.md">
 
-<meta name="docs-viewer-commit" content="9f60769ed0a027446e9d04fd30677f79aeaa45af">
+<meta name="docs-viewer-commit" content="e34f1ff19d06cfe1366a8ff76838ca87a672ef7c">
 <meta name="docs-viewer-applies-to" content="Applies to v0.27.0. The description was originally checked against source 4779784 on October 24th, 2026, and the correction rule below was checked against v0.27.0. Use the running instance contract for exact behavior.">
 <link rel="icon" href="/pr-2987/favicon.svg" type="image/svg+xml">
 <link rel="icon" href="/pr-2987/favicon.ico" sizes="any">
@@ -3298,7 +3298,7 @@ a:focus-visible,pre:focus-visible,.dv-table:focus-visible,summary:focus-visible{
 
 <h1>Observations</h1>
 <p class="dv-summary">An observation records a claim about an entity at a point in the record's history; a later claim does not edit the earlier one.</p>
-<p class="dv-meta">Source: <code>docs/topics/architecture/observations.md</code> · <a href="/pr-2987/source/observations.md">Read Markdown</a> · <code>9f60769</code></p>
+<p class="dv-meta">Source: <code>docs/topics/architecture/observations.md</code> · <a href="/pr-2987/source/observations.md">Read Markdown</a> · <code>e34f1ff</code></p>
 <figure class="dv-visual"><img src="/pr-2987/brand/october/topic/observations.webp" alt="A document and an email connect to separately recorded observations"><figcaption>Each supplied source remains separate from the observation recorded from it.</figcaption></figure>
 </header>
 <div class="dv-body">
@@ -3307,7 +3307,7 @@ a:focus-visible,pre:focus-visible,.dv-table:focus-visible,summary:focus-visible{
 <p>Fields are interpreted under a declared entity schema. A submitted key that the schema does not declare may be retained as a raw fragment rather than appearing in the entity's current fields. After a write, retrieve the entity and verify the exact field, not merely the response status.</p>
 <p>An omitted field says less than an explicit value. For example, omitting a status from a new observation leaves the previous status claim available for the reducer; submitting a concrete status creates another claim to consider. Null, zero and an empty string also have their own meanings under the schema and should not be used as a generic spelling for "unknown."</p>
 <h2 id="corrections-add-evidence">Corrections add evidence</h2>
-<p>A correction creates another observation. The earlier observation remains inspectable, which lets a reader understand why the current value differs from the first recorded value. While its observation remains stored and associated with the entity, a correction stays authoritative on its field until a later correction replaces it, whatever the field's merge policy. A merge or split can move the observation, and maintenance can delete it. An ordinary write does not displace it. Among several corrections, the field's merge policy still applies, so <code>merge_array_by_key</code> combines them by key.</p>
+<p>A correction creates another observation. The earlier observation stays inspectable while it remains stored and associated with the entity, which lets a reader understand why the current value differs from the first recorded value. While its observation remains stored and associated with the entity, a correction stays authoritative on its field until a later correction replaces it, whatever the field's merge policy. A merge or split can move the observation, and maintenance can delete it. An ordinary write does not displace it. Among several corrections, the field's merge policy still applies, so <code>merge_array_by_key</code> combines them by key.</p>
 <p>Where a field holds no correction, its merge policy decides among ordinary writes. For a field whose policy is <code>last_write</code>, the later observed timestamp decides. For a field configured as <code>highest_priority</code>, the source priority and then defined tie breakers decide. Array merge policies have their own contribution rules. Read the policy for the entity type before predicting the winner.</p>
 <h2 id="reinterpretation-and-history">Reinterpretation and history</h2>
 <p>Reinterpreting a source creates new observations with its own configuration context; it does not silently alter the older interpretation. AI-assisted extraction may produce a different result on a later run, so inspect the new observation and its configuration. Deterministic snapshot computation begins after the observation set and schema are fixed.</p>
