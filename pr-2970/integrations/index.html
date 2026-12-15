@@ -9,7 +9,7 @@
 <link rel="canonical" href="https://neotoma.io/integrations/">
 <link rel="alternate" hreflang="en" href="https://neotoma.io/integrations/">
 <link rel="alternate" hreflang="es" href="https://neotoma.io/es/integrations/">
-<link rel="alternate" type="text/markdown" href="/pr-2970/source/integrations.md" title="Markdown source at 77e48de">
+<link rel="alternate" type="text/markdown" href="/pr-2970/source/integrations.md" title="Markdown source at 5cb67c6">
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="Neotoma">
 <meta property="og:title" content="Integrations matrix | Neotoma">
@@ -30,7 +30,7 @@
 <meta name="twitter:image:alt" content="Neotoma, the system of record for AI agents. A paper archive of retained records connects with a person, task, conversation, agent and date record.">
 <meta name="docs-viewer-source" content="docs/integrations/matrix.md">
 
-<meta name="docs-viewer-commit" content="77e48de9739fb02cd43be01b554bf4e9dd430f59">
+<meta name="docs-viewer-commit" content="5cb67c6836c7c1c5aeebe86e0d068ed0c00e461d">
 
 <link rel="icon" href="/pr-2970/favicon.svg" type="image/svg+xml">
 <link rel="icon" href="/pr-2970/favicon.ico" sizes="any">
@@ -2780,22 +2780,14 @@
 .dark .plan-home > .plan-ground-band {
   background: var(--band);
 }
-/* The paper-art plates are cream and the light reading band is nearly the same tone
-   (about 1.01:1), so the figures dissolved into the section. Frame each plate with an
-   edge that holds at least 3:1 against both the band and the plate. Outline, not border,
-   so the figure's size and the page layout do not move. The dark band already separates
-   the plates (about 10:1), so it needs no frame. */
-.plan-home > .plan-ground-band {
-  --plan-figure-edge: #4c5a5f;
-}
+/* Lift the cream paper scenes gently off the reading band in both themes. */
 .plan-home > .plan-ground-band .plan-step-art .paper-scene,
 .plan-home > .plan-ground-band .plan-example-content .paper-scene {
-  outline: 2px solid var(--plan-figure-edge);
-  outline-offset: 0;
+  box-shadow: 0 8px 24px -8px rgba(40, 55, 47, 0.28), 0 1px 5px rgba(40, 55, 47, 0.12);
 }
 .dark .plan-home > .plan-ground-band .plan-step-art .paper-scene,
 .dark .plan-home > .plan-ground-band .plan-example-content .paper-scene {
-  outline: 0;
+  box-shadow: 0 8px 24px -8px rgba(0, 0, 0, 0.4), 0 1px 5px rgba(0, 0, 0, 0.2);
 }
 .plan-home > .plan-interface-sheet {
   border-bottom: 1px solid var(--line);
@@ -3306,7 +3298,7 @@ a:focus-visible,pre:focus-visible,.dv-table:focus-visible,summary:focus-visible{
 
 <h1>Integrations matrix</h1>
 <p class="dv-summary">Compare Neotoma connection paths and their verification requirements across documented hosts.</p>
-<p class="dv-meta">Source: <code>docs/integrations/matrix.md</code> · <a href="/pr-2970/source/integrations.md">Read Markdown</a> · <code>77e48de</code></p>
+<p class="dv-meta">Source: <code>docs/integrations/matrix.md</code> · <a href="/pr-2970/source/integrations.md">Read Markdown</a> · <code>5cb67c6</code></p>
 <figure class="dv-visual"><img src="/pr-2970/brand/october/topic/integrations.webp" alt="Host paths differ: supported setup, manual MCP configuration, and native plugins require their own checks."><figcaption>Host paths differ: supported setup, manual MCP configuration, and native plugins require their own checks.</figcaption></figure>
 </header>
 <div class="dv-body">

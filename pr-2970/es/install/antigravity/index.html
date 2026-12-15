@@ -9,7 +9,7 @@
 <link rel="canonical" href="https://neotoma.io/es/install/antigravity/">
 <link rel="alternate" hreflang="en" href="https://neotoma.io/install/antigravity/">
 <link rel="alternate" hreflang="es" href="https://neotoma.io/es/install/antigravity/">
-<link rel="alternate" type="text/markdown" href="/pr-2970/source/es/install/antigravity.md" title="Markdown source at 77e48de">
+<link rel="alternate" type="text/markdown" href="/pr-2970/source/es/install/antigravity.md" title="Markdown source at 5cb67c6">
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="Neotoma">
 <meta property="og:title" content="Conecta Neotoma a Antigravity | Neotoma">
@@ -30,7 +30,7 @@
 <meta name="twitter:image:alt" content="Neotoma, sistema de registro para agentes de IA. Un archivo de registros conservados se conecta con una persona, una tarea, una conversación, un agente y un registro de fecha.">
 <meta name="docs-viewer-source" content="docs/guides/connections/es/antigravity.md">
 <meta name="docs-viewer-original-source" content="docs/guides/connections/antigravity.md">
-<meta name="docs-viewer-commit" content="77e48de9739fb02cd43be01b554bf4e9dd430f59">
+<meta name="docs-viewer-commit" content="5cb67c6836c7c1c5aeebe86e0d068ed0c00e461d">
 
 <link rel="icon" href="/pr-2970/favicon.svg" type="image/svg+xml">
 <link rel="icon" href="/pr-2970/favicon.ico" sizes="any">
@@ -2780,22 +2780,14 @@
 .dark .plan-home > .plan-ground-band {
   background: var(--band);
 }
-/* The paper-art plates are cream and the light reading band is nearly the same tone
-   (about 1.01:1), so the figures dissolved into the section. Frame each plate with an
-   edge that holds at least 3:1 against both the band and the plate. Outline, not border,
-   so the figure's size and the page layout do not move. The dark band already separates
-   the plates (about 10:1), so it needs no frame. */
-.plan-home > .plan-ground-band {
-  --plan-figure-edge: #4c5a5f;
-}
+/* Lift the cream paper scenes gently off the reading band in both themes. */
 .plan-home > .plan-ground-band .plan-step-art .paper-scene,
 .plan-home > .plan-ground-band .plan-example-content .paper-scene {
-  outline: 2px solid var(--plan-figure-edge);
-  outline-offset: 0;
+  box-shadow: 0 8px 24px -8px rgba(40, 55, 47, 0.28), 0 1px 5px rgba(40, 55, 47, 0.12);
 }
 .dark .plan-home > .plan-ground-band .plan-step-art .paper-scene,
 .dark .plan-home > .plan-ground-band .plan-example-content .paper-scene {
-  outline: 0;
+  box-shadow: 0 8px 24px -8px rgba(0, 0, 0, 0.4), 0 1px 5px rgba(0, 0, 0, 0.2);
 }
 .plan-home > .plan-interface-sheet {
   border-bottom: 1px solid var(--line);
@@ -3306,7 +3298,7 @@ a:focus-visible,pre:focus-visible,.dv-table:focus-visible,summary:focus-visible{
 
 <h1>Conecta Neotoma a Antigravity</h1>
 <p class="dv-summary">Conecta una instancia de Neotoma mediante los ajustes de servidor MCP personalizado de Antigravity.</p>
-<p class="dv-meta">Fuente de esta traducción: <code>docs/guides/connections/es/antigravity.md</code> · <a href="/pr-2970/source/es/install/antigravity.md">Leer Markdown</a> · Original en inglés: <code>docs/guides/connections/antigravity.md</code> · <a href="/pr-2970/source/install/antigravity.md">Leer original</a> · <code>77e48de</code></p>
+<p class="dv-meta">Fuente de esta traducción: <code>docs/guides/connections/es/antigravity.md</code> · <a href="/pr-2970/source/es/install/antigravity.md">Leer Markdown</a> · Original en inglés: <code>docs/guides/connections/antigravity.md</code> · <a href="/pr-2970/source/install/antigravity.md">Leer original</a> · <code>5cb67c6</code></p>
 
 </header>
 <div class="dv-body">
