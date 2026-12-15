@@ -9,7 +9,7 @@
 <link rel="canonical" href="https://neotoma.io/es/install/cursor/">
 <link rel="alternate" hreflang="en" href="https://neotoma.io/install/cursor/">
 <link rel="alternate" hreflang="es" href="https://neotoma.io/es/install/cursor/">
-<link rel="alternate" type="text/markdown" href="/pr-2972/source/es/install/cursor.md" title="Markdown source at 95c287b">
+<link rel="alternate" type="text/markdown" href="/pr-2972/source/es/install/cursor.md" title="Markdown source at 44c0e01">
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="Neotoma">
 <meta property="og:title" content="Conectar Cursor con Neotoma | Neotoma">
@@ -30,7 +30,7 @@
 <meta name="twitter:image:alt" content="Neotoma, sistema de registro para agentes de IA. Un archivo de registros conservados se conecta con una persona, una tarea, una conversación, un agente y un registro de fecha.">
 <meta name="docs-viewer-source" content="docs/guides/connections/es/cursor.md">
 <meta name="docs-viewer-original-source" content="docs/guides/connections/cursor.md">
-<meta name="docs-viewer-commit" content="95c287be872b122b127d43ace09fa18a81df0eeb">
+<meta name="docs-viewer-commit" content="44c0e0160d2be05c6651d1a902f441c428a5dd94">
 
 <link rel="icon" href="/pr-2972/favicon.svg" type="image/svg+xml">
 <link rel="icon" href="/pr-2972/favicon.ico" sizes="any">
@@ -2780,22 +2780,14 @@
 .dark .plan-home > .plan-ground-band {
   background: var(--band);
 }
-/* The paper-art plates are cream and the light reading band is nearly the same tone
-   (about 1.01:1), so the figures dissolved into the section. Frame each plate with an
-   edge that holds at least 3:1 against both the band and the plate. Outline, not border,
-   so the figure's size and the page layout do not move. The dark band already separates
-   the plates (about 10:1), so it needs no frame. */
-.plan-home > .plan-ground-band {
-  --plan-figure-edge: #4c5a5f;
-}
+/* Lift the cream paper scenes gently off the reading band in both themes. */
 .plan-home > .plan-ground-band .plan-step-art .paper-scene,
 .plan-home > .plan-ground-band .plan-example-content .paper-scene {
-  outline: 2px solid var(--plan-figure-edge);
-  outline-offset: 0;
+  box-shadow: 0 8px 24px -8px rgba(40, 55, 47, 0.28), 0 1px 5px rgba(40, 55, 47, 0.12);
 }
 .dark .plan-home > .plan-ground-band .plan-step-art .paper-scene,
 .dark .plan-home > .plan-ground-band .plan-example-content .paper-scene {
-  outline: 0;
+  box-shadow: 0 8px 24px -8px rgba(0, 0, 0, 0.4), 0 1px 5px rgba(0, 0, 0, 0.2);
 }
 .plan-home > .plan-interface-sheet {
   border-bottom: 1px solid var(--line);
@@ -3306,7 +3298,7 @@ a:focus-visible,pre:focus-visible,.dv-table:focus-visible,summary:focus-visible{
 
 <h1>Conectar Cursor con Neotoma</h1>
 <p class="dv-summary">Cursor puede cargar Neotoma desde su configuración MCP de proyecto o de usuario. Elige el ámbito que quieres usar y comprueba las herramientas de Cursor después de configurarlo.</p>
-<p class="dv-meta">Fuente de esta traducción: <code>docs/guides/connections/es/cursor.md</code> · <a href="/pr-2972/source/es/install/cursor.md">Leer Markdown</a> · Original en inglés: <code>docs/guides/connections/cursor.md</code> · <a href="/pr-2972/source/install/cursor.md">Leer original</a> · <code>95c287b</code></p>
+<p class="dv-meta">Fuente de esta traducción: <code>docs/guides/connections/es/cursor.md</code> · <a href="/pr-2972/source/es/install/cursor.md">Leer Markdown</a> · Original en inglés: <code>docs/guides/connections/cursor.md</code> · <a href="/pr-2972/source/install/cursor.md">Leer original</a> · <code>44c0e01</code></p>
 <figure class="dv-visual"><img src="/pr-2972/brand/october/topic/install-cursor.webp" alt="La configuración de Cursor dirige sus herramientas a un servidor."><figcaption>La configuración de proyecto o usuario de Cursor identifica el servidor de Neotoma al que llaman sus herramientas.</figcaption></figure>
 </header>
 <div class="dv-body">
@@ -3328,7 +3320,7 @@ a:focus-visible,pre:focus-visible,.dv-table:focus-visible,summary:focus-visible{
 </ul>
 
 </div>
-<section class="dv-topic-links" aria-labelledby="dv-related-title"><h2 id="dv-related-title">Temas relacionados</h2><div class="dv-topic-grid"><a href="/pr-2972/es/install/claude-code/"><img src="/pr-2972/brand/october/topic/install-claude-code.webp" alt="" loading="lazy" width="900" height="600"><strong>Conectar Claude Code con Neotoma</strong><span>Claude Code puede iniciar Neotoma como proceso MCP local mientras trabajas en un proyecto. Usa la opción de configuración compatible de Neotoma y después examina la conexión en Claude Code.</span></a><a href="/pr-2972/es/install/codex/"><img src="/pr-2972/brand/october/topic/install-codex.webp" alt="" loading="lazy" width="900" height="600"><strong>Conectar Codex CLI con Neotoma</strong><span>Codex CLI lee los servidores MCP de su configuración. La opción de configuración de Neotoma escribe una entrada stdio local; un servidor remoto necesita el flujo HTTP y de autenticación independiente de Codex.</span></a><a href="/pr-2972/es/install/openclaw/"><img src="/pr-2972/brand/october/topic/install-openclaw.webp" alt="" loading="lazy" width="900" height="600"><strong>Conectar OpenClaw con Neotoma</strong><span>OpenClaw se conecta primero mediante el plugin nativo de Neotoma. El comando de configuración de Neotoma puede añadir después capas de instrucciones y MCP, pero no instala ese plugin.</span></a><a href="/pr-2972/es/install/claude-desktop/"><img src="/pr-2972/brand/october/topic/install-claude-desktop.webp" alt="" loading="lazy" width="900" height="600"><strong>Conectar Claude Desktop con Neotoma</strong><span>Claude Desktop carga servidores MCP locales desde su configuración de usuario. Para escribir en el destino de Desktop, la configuración de Neotoma necesita indicar expresamente el ámbito de usuario.</span></a></div></section>
+<section class="dv-topic-links" aria-labelledby="dv-related-title"><h2 id="dv-related-title">Temas relacionados</h2><div class="dv-topic-grid"><a href="/pr-2972/es/install/claude-code/"><img src="/pr-2972/brand/october/topic/install-claude-code.webp" alt="" loading="lazy" width="900" height="600"><strong>Conectar Claude Code con Neotoma</strong><span>Claude Code puede iniciar Neotoma como proceso MCP local mientras trabajas en un proyecto. Usa la opción de configuración compatible de Neotoma y después examina la conexión en Claude Code.</span></a><a href="/pr-2972/es/install/codex/"><img src="/pr-2972/brand/october/topic/install-codex.webp" alt="" loading="lazy" width="900" height="600"><strong>Conectar Codex CLI con Neotoma</strong><span>Codex CLI lee los servidores MCP de su configuración. La opción de configuración de Neotoma escribe una entrada stdio local; un servidor remoto necesita el flujo HTTP y de autenticación independiente de Codex.</span></a><a href="/pr-2972/es/install/openclaw/"><img src="/pr-2972/brand/october/topic/install-openclaw.webp" alt="" loading="lazy" width="900" height="600"><strong>Conectar OpenClaw con Neotoma</strong><span>OpenClaw se conecta primero mediante el plugin nativo de Neotoma. El comando de configuración de Neotoma puede añadir después capas de instrucciones y MCP, pero no instala ese plugin.</span></a><a href="/pr-2972/es/install/claude-desktop/"><img src="/pr-2972/brand/october/topic/install-claude-desktop.webp" alt="" loading="lazy" width="900" height="600"><strong>Conectar Claude Desktop con Neotoma</strong><span>Claude Desktop carga servidores MCP locales desde su configuración de usuario. Neotoma escribe en el destino de Desktop cuando se selecciona --tool claude-desktop, independientemente del ámbito de instalación.</span></a></div></section>
 <nav class="dv-pager" aria-label="Documento anterior y siguiente"><a class="prev" href="/pr-2972/es/install/claude-code/" rel="prev"><span class="dv-mono">Anterior</span>Conectar Claude Code con Neotoma</a><a class="next" href="/pr-2972/es/install/codex/" rel="next"><span class="dv-mono">Siguiente</span>Conectar Codex CLI con Neotoma</a></nav>
 </article>
 </main>

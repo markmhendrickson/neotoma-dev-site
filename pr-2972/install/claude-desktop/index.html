@@ -4,16 +4,16 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Connect Claude Desktop | Neotoma</title>
-<meta name="description" content="Claude Desktop loads local MCP servers from its user configuration. Neotoma setup needs explicit user scope to write the Desktop destination.">
+<meta name="description" content="Claude Desktop loads local MCP servers from its user configuration. Neotoma setup writes the Desktop destination when --tool claude-desktop is selected…">
 <meta name="robots" content="noindex,follow">
 <link rel="canonical" href="https://neotoma.io/install/claude-desktop/">
 <link rel="alternate" hreflang="en" href="https://neotoma.io/install/claude-desktop/">
 <link rel="alternate" hreflang="es" href="https://neotoma.io/es/install/claude-desktop/">
-<link rel="alternate" type="text/markdown" href="/pr-2972/source/install/claude-desktop.md" title="Markdown source at 95c287b">
+<link rel="alternate" type="text/markdown" href="/pr-2972/source/install/claude-desktop.md" title="Markdown source at 44c0e01">
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="Neotoma">
 <meta property="og:title" content="Connect Claude Desktop | Neotoma">
-<meta property="og:description" content="Claude Desktop loads local MCP servers from its user configuration. Neotoma setup needs explicit user scope to write the Desktop destination.">
+<meta property="og:description" content="Claude Desktop loads local MCP servers from its user configuration. Neotoma setup writes the Desktop destination when --tool claude-desktop is selected…">
 <meta property="og:url" content="https://neotoma.io/install/claude-desktop/">
 <meta property="og:locale" content="en_US">
 <meta property="og:image" content="https://neotoma.io/brand/october/social/neotoma-archive-en-20261030.png">
@@ -23,14 +23,14 @@
 <meta property="og:image:alt" content="Neotoma, the system of record for AI agents. A paper archive of retained records connects with a person, task, conversation, agent and date record.">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Connect Claude Desktop | Neotoma">
-<meta name="twitter:description" content="Claude Desktop loads local MCP servers from its user configuration. Neotoma setup needs explicit user scope to write the Desktop destination.">
+<meta name="twitter:description" content="Claude Desktop loads local MCP servers from its user configuration. Neotoma setup writes the Desktop destination when --tool claude-desktop is selected…">
 <meta name="twitter:image" content="https://neotoma.io/brand/october/social/neotoma-archive-en-20261030.png">
 <meta name="twitter:image:width" content="1200">
 <meta name="twitter:image:height" content="630">
 <meta name="twitter:image:alt" content="Neotoma, the system of record for AI agents. A paper archive of retained records connects with a person, task, conversation, agent and date record.">
 <meta name="docs-viewer-source" content="docs/guides/connections/claude-desktop.md">
 
-<meta name="docs-viewer-commit" content="95c287be872b122b127d43ace09fa18a81df0eeb">
+<meta name="docs-viewer-commit" content="44c0e0160d2be05c6651d1a902f441c428a5dd94">
 
 <link rel="icon" href="/pr-2972/favicon.svg" type="image/svg+xml">
 <link rel="icon" href="/pr-2972/favicon.ico" sizes="any">
@@ -2780,22 +2780,14 @@
 .dark .plan-home > .plan-ground-band {
   background: var(--band);
 }
-/* The paper-art plates are cream and the light reading band is nearly the same tone
-   (about 1.01:1), so the figures dissolved into the section. Frame each plate with an
-   edge that holds at least 3:1 against both the band and the plate. Outline, not border,
-   so the figure's size and the page layout do not move. The dark band already separates
-   the plates (about 10:1), so it needs no frame. */
-.plan-home > .plan-ground-band {
-  --plan-figure-edge: #4c5a5f;
-}
+/* Lift the cream paper scenes gently off the reading band in both themes. */
 .plan-home > .plan-ground-band .plan-step-art .paper-scene,
 .plan-home > .plan-ground-band .plan-example-content .paper-scene {
-  outline: 2px solid var(--plan-figure-edge);
-  outline-offset: 0;
+  box-shadow: 0 8px 24px -8px rgba(40, 55, 47, 0.28), 0 1px 5px rgba(40, 55, 47, 0.12);
 }
 .dark .plan-home > .plan-ground-band .plan-step-art .paper-scene,
 .dark .plan-home > .plan-ground-band .plan-example-content .paper-scene {
-  outline: 0;
+  box-shadow: 0 8px 24px -8px rgba(0, 0, 0, 0.4), 0 1px 5px rgba(0, 0, 0, 0.2);
 }
 .plan-home > .plan-interface-sheet {
   border-bottom: 1px solid var(--line);
@@ -3305,22 +3297,22 @@ a:focus-visible,pre:focus-visible,.dv-table:focus-visible,summary:focus-visible{
 <header class="dv-head">
 
 <h1>Connect Claude Desktop</h1>
-<p class="dv-summary">Claude Desktop loads local MCP servers from its user configuration. Neotoma setup needs explicit user scope to write the Desktop destination.</p>
-<p class="dv-meta">Source: <code>docs/guides/connections/claude-desktop.md</code> · <a href="/pr-2972/source/install/claude-desktop.md">Read Markdown</a> · <code>95c287b</code></p>
+<p class="dv-summary">Claude Desktop loads local MCP servers from its user configuration. Neotoma setup writes the Desktop destination when --tool claude-desktop is selected, regardless of install scope.</p>
+<p class="dv-meta">Source: <code>docs/guides/connections/claude-desktop.md</code> · <a href="/pr-2972/source/install/claude-desktop.md">Read Markdown</a> · <code>44c0e01</code></p>
 <figure class="dv-visual"><img src="/pr-2972/brand/october/topic/install-claude-desktop.webp" alt="Claude Desktop&#39;s user-level server configuration connects the desktop client to Neotoma."><figcaption>Claude Desktop's user-level server configuration connects the desktop client to Neotoma.</figcaption></figure>
 </header>
 <div class="dv-body">
 <p>Release reference: v0.26.0 (<code>b6ae615</code>, October 27th, 2026). The path was checked against source <code>4779784</code> and vendor documentation on October 24th, 2026; that source is included in this release. Installed-host compatibility and Windows behavior were not smoke tested.</p>
-<p><strong>Path:</strong> CLI setup with user scope for local stdio MCP.</p>
+<p><strong>Path:</strong> CLI setup for local stdio MCP by default.</p>
 <h2 id="before-connecting">Before connecting</h2>
 <p>Local setup installs a CLI, initializes local profiles, and may write host MCP, instruction, and permission files; optional hooks or skills can capture later events. Read <a href="/pr-2972/install/system-changes/">what changes on your system</a> before running the command.</p>
 <p>Follow the <a href="/pr-2972/install/">human connection index</a> to install and initialize Neotoma. The <code>neotoma</code> executable must be on the same machine that runs a local stdio host. Use <code>neotoma status --json</code> to inspect Neotoma-side state. Remote connections require a reachable authenticated HTTPS <code>/mcp</code> endpoint; local stdio does not make a service remote. Keep credentials out of shared project files.</p>
 <h2 id="configure">Configure</h2>
-<div class="dv-code"><span class="dv-code-lang">bash</span><pre tabindex="0"><code class="language-bash">neotoma setup <span class="token parameter variable">--tool</span> claude-desktop --install-scope user
+<div class="dv-code"><span class="dv-code-lang">bash</span><pre tabindex="0"><code class="language-bash">neotoma setup <span class="token parameter variable">--tool</span> claude-desktop
 </code></pre></div>
-<p>The explicit user scope matters: the default project setup path can target <code>.cursor/mcp.json</code> rather than the Desktop config. Inspect Claude Desktop's actual MCP config and restart the app. A remote Claude connector is a separate host workflow requiring a reachable authenticated endpoint; it is not configured by this local stdio command.</p>
+<p>The command writes Claude Desktop's user configuration. If you select a signed HTTP transport preset (<code>a</code>, <code>d</code>, or <code>e</code>), setup creates a local signing keypair when one is missing. Inspect Claude Desktop's actual MCP config and restart the app. A remote Claude connector is a separate host workflow requiring a reachable authenticated endpoint; it is not configured by this local stdio command.</p>
 <h2 id="verify-and-recover">Verify and recover</h2>
-<p>Inspect <code>claude_desktop_config.json</code>, restart Desktop, and call <code>retrieve_entities</code> for a known entity. If the file was not written, confirm <code>--install-scope user</code> and inspect the CLI output. An empty retrieval is not evidence that a data profile is empty; test a known positive.</p>
+<p>Inspect <code>claude_desktop_config.json</code>, restart Desktop, and call <code>retrieve_entities</code> for a known entity. If the file was not written, inspect the CLI output and the target path. An empty retrieval is not evidence that a data profile is empty; test a known positive.</p>
 <h2 id="sources">Sources</h2>
 <ul>
 <li><a href="https://modelcontextprotocol.io/quickstart/user">MCP Desktop quickstart</a></li>
