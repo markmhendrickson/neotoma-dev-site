@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <!DOCTYPE html><html lang="en" dir="ltr"><head>
-    <meta name="neotoma-ui-head" content="0048dd3dc4ce68a5d0799b2a07fea37c4a2cbc30">
-    <meta name="neotoma-ui-source" content="44a58d826fd5629f0984dfae5c4ba9f694a9baa1546fe05c6f30dffe1cf17463">
+    <meta name="neotoma-ui-head" content="31b9cc3a102394adb610823517451a703f9352ee">
+    <meta name="neotoma-ui-source" content="a554d0779a777d56bcde83c93feb7d98b99e594f7bafb38f3c191a71da0a9605">
     <meta name="neotoma-ui-mode" content="preview">
 
     <meta charset="UTF-8">
@@ -46,7 +46,7 @@
     <script type="module" crossorigin="" src="/pr-2994/assets/main-DaJJvL3u.js"></script>
     <link rel="stylesheet" crossorigin="" href="/pr-2994/assets/main-BeNLQjrp.css">
   
-    <!-- build: 0048dd3 -->
+    <!-- build: 31b9cc3 -->
       <link rel="alternate" hreflang="x-default" href="https://neotoma.io/markdown/skills/recover-sqlite-database" data-rh="true">
     <link rel="alternate" hreflang="en" href="https://neotoma.io/markdown/skills/recover-sqlite-database" data-rh="true">
   </head>
@@ -54,7 +54,7 @@
     <div id="root"><iframe title="Markdown capture" aria-hidden="true" width="1280" height="900" class="pointer-events-none fixed left-[-9999px] top-0 z-[-1] border-0 opacity-0" sandbox="allow-same-origin allow-scripts allow-forms"></iframe><div class="min-h-screen bg-background text-foreground"><pre class="whitespace-pre-wrap break-words p-4 font-mono text-[13px] leading-relaxed text-foreground">&lt;!--
   Full-page Markdown export (rendered HTML → GFM).
   Source: https://neotoma.io/skills/recover-sqlite-database
-  Generated: 2026-12-20T19:04:16.796Z
+  Generated: 2026-12-20T19:32:09.135Z
 --&gt;
 [All skills](/skills)
 
@@ -66,9 +66,9 @@ Troubleshooting skill for when Neotoma's local SQLite database becomes corrupted
 
 ## Skill instructions
 
-Neotoma errors such as database disk image is malformed , failed PRAGMA integrity check , or btreeInitPage / SQLITE CORRUPT on the local SQLite file (neotoma.db or neotoma.prod.db under NEOTOMA DATA DIR). - sqlite3 CLI on PATH (macOS usually has it). - Stop Neotoma (MCP stdio processes, neotoma api, anything using the DB) before --recover or before swapping files. From the Neotoma install location: Output is a sibling file like neotoma.prod.recovered-&lt;timestamp .db. Verify it reports PRAGMA integrity check: ok , then manually archive the live…
+Check integrity and recover a corrupted Neotoma database Troubleshooting skill for when Neotoma's local SQLite database becomes corrupted. Checks integrity, runs .recover, and guides the user through swapping the recovered database file.
 
-Preview from repository markdown.
+Loading preview from repository…
 
 Install and runtime steps for Recover SQLite Database live in the file below.Agents should fetch the **raw URL**; humans can use GitHub browse. Follow prerequisites, MCP setup, and workflow there after `neotoma setup` when the skill is installed via the package.
 
