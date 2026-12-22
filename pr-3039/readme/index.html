@@ -9,7 +9,7 @@
 <link rel="canonical" href="https://neotoma.io/readme/">
 <link rel="alternate" hreflang="en" href="https://neotoma.io/readme/">
 <link rel="alternate" hreflang="es" href="https://neotoma.io/es/readme/">
-<link rel="alternate" type="text/markdown" href="/pr-3039/source/readme.md" title="Markdown source at 98c9232">
+<link rel="alternate" type="text/markdown" href="/pr-3039/source/readme.md" title="Markdown source at a3ea70f">
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="Neotoma">
 <meta property="og:title" content="Start here | Neotoma">
@@ -30,7 +30,7 @@
 <meta name="twitter:image:alt" content="Neotoma, the system of record for AI agents. A paper archive of retained records connects with a person, task, conversation, agent and date record.">
 <meta name="docs-viewer-source" content="docs/topics/start.md">
 
-<meta name="docs-viewer-commit" content="98c92329eaccad0c25971fb73414a3f406a1bbf9">
+<meta name="docs-viewer-commit" content="a3ea70f01e63da08f45ba21366538287af2f0bae">
 <meta name="docs-viewer-applies-to" content="Applies to v0.26.0 (b6ae615, published October 27th, 2026). The description was originally checked against source 4779784 on October 24th, 2026; that source is included in this release. Use the running instance contract for exact behavior.">
 <link rel="icon" href="/pr-3039/favicon.svg" type="image/svg+xml">
 <link rel="icon" href="/pr-3039/favicon.ico" sizes="any">
@@ -3298,13 +3298,13 @@ a:focus-visible,pre:focus-visible,.dv-table:focus-visible,summary:focus-visible{
 
 <h1>Start here</h1>
 <p class="dv-summary">Neotoma gives agents a shared record of changing facts, with a way to inspect the evidence behind the current value.</p>
-<p class="dv-meta">Source: <code>docs/topics/start.md</code> · <a href="/pr-3039/source/readme.md">Read Markdown</a> · <code>98c9232</code></p>
+<p class="dv-meta">Source: <code>docs/topics/start.md</code> · <a href="/pr-3039/source/readme.md">Read Markdown</a> · <code>a3ea70f</code></p>
 <figure class="dv-visual"><img src="/pr-3039/brand/october/topic/readme.webp" alt="Start with supplied material, maintain an entity, and let an agent read its selected fields."><figcaption>Start with supplied material, maintain an entity, and let an agent read its selected fields.</figcaption></figure>
 </header>
 <div class="dv-body">
 <h2 id="what-it-is-for">What it is for</h2>
 <p>An agent can write an observation, retrieve the resulting entity, and follow that value back to its source. A correction adds new evidence about what should be current; the earlier observation remains available for inspection. The same record is exposed through MCP, the CLI, and the HTTP API.</p>
-<p>Neotoma is the system of record for <strong>agent-held state</strong>. It does not replace an application's own business database, and it does not decide what an agent should do next. <a href="/pr-3039/architecture/">How the record works</a> explains that boundary.</p>
+<p>Neotoma is the system of record for <strong>agent-held state</strong> and for any business records an adopter chooses to store there. Where an application keeps its own database for reporting, Neotoma holds provenance and corrections beside it; a history-keeping sync-out is planned, not shipped. Neotoma does not decide what an agent should do next. <a href="/pr-3039/architecture/">How the record works</a> explains that boundary.</p>
 <h2 id="decide-whether-it-fits">Decide whether it fits</h2>
 <p>It is useful when multiple agents or tools need to share facts that change, or when a current answer needs a visible source. A single agent working in one narrow domain may not need a separate record. Start with one concrete workflow and check whether the current value and its provenance are both retrievable.</p>
 <h2 id="next-steps">Next steps</h2>
